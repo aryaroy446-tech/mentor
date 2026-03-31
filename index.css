@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-dark-text;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-dark-card/50 backdrop-blur-xl border border-dark-border shadow-lg rounded-2xl;
+  }
+  
+  .neon-button {
+    @apply relative overflow-hidden bg-brand-blue text-white font-medium py-3 px-6 rounded-xl transition-all duration-300 hover:shadow-[0_0_20px_rgba(59,130,246,0.6)] active:scale-95;
+  }
+  
+  .neon-button-outline {
+    @apply border border-brand-blue text-brand-blue font-medium py-3 px-6 rounded-xl transition-all duration-300 hover:bg-brand-blue/10 hover:shadow-[0_0_15px_rgba(59,130,246,0.3)] active:scale-95;
+  }
+}
+
+/* Custom Scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
